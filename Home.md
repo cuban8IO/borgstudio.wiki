@@ -1,1 +1,35 @@
-Welcome to the borgstudio wiki!
+**BorgStudio** is a desktop app for [BorgBackup](https://www.borgbackup.org/): it creates and uploads backups, cleans
+up old archives, lets you browse, search, mount and restore archives – without the command line. It runs on Windows,
+macOS and Linux; on Windows it uses borg inside WSL.
+
+![BorgStudio with three repositories and the archives of one](images/main-archives.png)
+
+## Where to start
+
+1. [Installation](Installation) – download BorgStudio and install borg.
+2. [Getting started](Getting-Started) – your first repository and your first backup in five minutes.
+
+## Using BorgStudio
+
+| Page | What it covers |
+|---|---|
+| [Repositories](Repositories) | Local folders, SSH servers and Hetzner Storage Boxes; passphrases; the repository key |
+| [Backup jobs](Backup-Jobs) | What to back up, what to leave out, compression, running a backup |
+| [Cleaning up](Cleaning-Up) | Keeping daily/weekly/monthly archives, freeing space |
+| [Archives](Archives) | The archive list, the archive browser, searching all archives, versions of a file |
+| [Restoring files](Restoring-Files) | Into a folder or back to the original place |
+| [Mounting archives](Mounting-Archives) | An archive as a read-only folder in Explorer, Finder or your file manager |
+| [Security](Security) | App lock with a PIN, the vault, the system keychain, SSH keys |
+| [Settings and updates](Settings-and-Updates) | Language, automatic lock, updates |
+| [Moving to another computer](Moving-to-Another-Computer) | Exporting and importing all settings |
+| [Troubleshooting](Troubleshooting) | Common problems and where BorgStudio keeps its files |
+| [Plugins](Plugins) | Adding your own repository providers |
+
+## Good to know
+
+- BorgStudio uses borg's normal repositories: everything it creates also works with the `borg` command line and
+  other borg tools, and existing repositories can be connected.
+- Passphrases and keys never leave your computer unencrypted. Without the passphrase **and** (for keyfile
+  repositories) the key, a backup cannot be restored – keep both safe.
+- The UI is in English and German.
+- Scheduled backups are planned for a later version.
