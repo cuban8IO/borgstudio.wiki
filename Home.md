@@ -33,3 +33,9 @@ macOS and Linux; on Windows it uses borg inside WSL.
   repositories) the key, a backup cannot be restored – keep both safe.
 - The UI is in English and German.
 - Scheduled backups are planned for a later version.
+
+## No warranty
+
+BorgStudio is free and provided **without any warranty**, as far as the law allows. A backup is only as good as its
+restore: [restore some files](Restoring-Files) from your backups now and then, and keep the passphrase and the
+repository key safe – without them nobody can restore your data.
