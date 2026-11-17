@@ -33,6 +33,8 @@ macOS and Linux; on Windows it uses borg inside WSL.
   repositories) the key, a backup cannot be restored – keep both safe.
 - The UI is in English and German.
 - Scheduled backups are planned for a later version.
+- BorgStudio is free and open source under the [MIT License](https://github.com/cuban8IO/borgstudio/blob/main/LICENSE); the
+  [product page](https://borgstudio.cuban8io.net/) shows what it does at a glance.
 
 ## No warranty
 

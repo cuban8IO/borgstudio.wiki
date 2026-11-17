@@ -15,7 +15,7 @@ switch it off if you prefer). When there is one, a banner shows at the top:
 
 ![A new version is available](images/main-update-banner.png)
 
-**Details…**, **Tools → Check for updates** or **Check now…** open the update window:
+**Details…**, **Help → Check for updates** or **Check now…** open the update window:
 
 ![The update window](images/update.png)
 
@@ -42,3 +42,13 @@ The update window offers the **release page** instead when BorgStudio cannot upd
 ## Lock and vault
 
 PIN, automatic lock and vault: see [Security](Security).
+
+## Help menu and About
+
+The **Help** menu opens this guide and the [product page](https://borgstudio.cuban8io.net/), looks for updates and
+shows **About BorgStudio**: the version, the "no warranty" note and links to the product page, this guide, the source
+code, the legal notice, the privacy policy, the MIT license and – in the downloaded packages – the licenses of the
+third-party software BorgStudio contains (`THIRD-PARTY-NOTICES.txt`, in a macOS bundle under `Contents/Resources`).
+
+At the first start BorgStudio shows once that it comes without warranty; creating a new repository shows a short
+reminder to test restoring, every time.
