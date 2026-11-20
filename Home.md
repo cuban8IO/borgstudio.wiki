@@ -1,8 +1,9 @@
 **BorgStudio** is a desktop app for [BorgBackup](https://www.borgbackup.org/): it creates and uploads backups, cleans
-up old archives, lets you browse, search, mount and restore archives – without the command line. It runs on Windows,
-macOS and Linux; on Windows it uses borg inside WSL.
+up old archives, runs them on a schedule, tells you when something needs you, shows how full your storage gets, and
+lets you browse, search, mount and restore archives – without the command line. It runs on Windows, macOS and Linux; on
+Windows it uses borg inside WSL.
 
-![BorgStudio with three repositories and the archives of one](images/main-archives.png)
+![BorgStudio's overview of all repositories](images/dashboard.png)
 
 ## Where to start
 
@@ -15,12 +16,16 @@ macOS and Linux; on Windows it uses borg inside WSL.
 |---|---|
 | [Repositories](Repositories) | Local folders, SSH servers and Hetzner Storage Boxes; passphrases; the repository key |
 | [Backup jobs](Backup-Jobs) | What to back up, what to leave out, compression, running a backup |
+| [Schedules](Schedules) | Daily, weekdays, every few hours; the system's task scheduler or BorgStudio in the background |
+| [Notifications](Notifications) | System notification, e-mail, webhook; full storage, overdue jobs, daily summary |
+| [Statistics](Statistics) | All repositories at a glance, storage forecast, the statistics of a repository |
 | [Cleaning up](Cleaning-Up) | Keeping daily/weekly/monthly archives, freeing space |
 | [Archives](Archives) | The archive list, the archive browser, searching all archives, versions of a file |
 | [Restoring files](Restoring-Files) | Into a folder or back to the original place |
 | [Mounting archives](Mounting-Archives) | An archive as a read-only folder in Explorer, Finder or your file manager |
 | [Security](Security) | App lock with a PIN, the vault, the system keychain, SSH keys |
 | [Settings and updates](Settings-and-Updates) | Language, automatic lock, updates |
+| [Incoming webhook](Incoming-Webhook) | Starting jobs from other programs over HTTP |
 | [Moving to another computer](Moving-to-Another-Computer) | Exporting and importing all settings |
 | [Troubleshooting](Troubleshooting) | Common problems and where BorgStudio keeps its files |
 | [Plugins](Plugins) | Adding your own repository providers |
@@ -32,7 +37,6 @@ macOS and Linux; on Windows it uses borg inside WSL.
 - Passphrases and keys never leave your computer unencrypted. Without the passphrase **and** (for keyfile
   repositories) the key, a backup cannot be restored – keep both safe.
 - The UI is in English and German.
-- Scheduled backups are planned for a later version.
 - BorgStudio is free and open source under the [MIT License](https://github.com/cuban8IO/borgstudio/blob/main/LICENSE); the
   [product page](https://borgstudio.cuban8io.net/) shows what it does at a glance.
 

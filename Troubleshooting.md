@@ -58,6 +58,26 @@ The data folder is
 | `ssh/` | confirmed server host keys; temporary key files during borg calls |
 | `plugins/` | external [plugins](Plugins) |
 | `updates/` | a downloaded update and `update.log` |
+| `logs/` | `scheduled.log` (runs without window, the daily check), `notifications.log` (what was sent, what failed) |
+| `history/` | the last 100 runs of each job |
+| `storage.json`, `storage-history/` | the last storage measurement and one per day, for the [forecast](Statistics) |
+| `notifications/` | which problems were reported already, the daily check |
+
+## A scheduled backup did not run
+
+- Look at the job's last run and at `logs/scheduled.log`: a run that could not start says why (disk not connected,
+  passphrase missing, vault not open for scheduled runs …).
+- With the task scheduler, runs only happen while you are logged in. On Windows the tasks are in the Task Scheduler
+  in the folder *BorgStudio*.
+- In the background, BorgStudio must be running (icon in the notification area) and the schedules not paused.
+
+## Notifications do not arrive
+
+- Use **Test** next to the channel: it shows the error right there.
+- On Windows the system notifications need the *BorgStudio* shortcut in the start menu, which BorgStudio creates itself;
+  *Focus assist / Do not disturb* keeps them in the notification center.
+- On Linux `notify-send` (package `libnotify-bin`) or `gdbus` must be installed.
+- Errors of earlier sends are in `logs/notifications.log`.
 
 ## Reporting a problem
 

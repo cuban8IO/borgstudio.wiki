@@ -1,4 +1,5 @@
-**Tools → Settings** holds the language, the updates and the app lock.
+**Tools → Settings** holds the language, the updates, who starts scheduled backups ([Schedules](Schedules)), the
+[incoming webhook](Incoming-Webhook) and the app lock.
 
 ![The settings window](images/settings.png)
 

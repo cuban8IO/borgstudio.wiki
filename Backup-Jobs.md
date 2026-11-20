@@ -46,4 +46,6 @@ repository's lock.
 
 ## Scheduled backups
 
-Not yet – planned for a later version. Until then, start backups with **Back up now**.
+A job can run by itself – daily, on weekdays or every few hours: see [Schedules](Schedules). In the editor,
+**Send notifications for this job** and **Report when there was no successful backup for … days** belong to
+[Notifications](Notifications); **May be started by the incoming webhook** to the [Incoming webhook](Incoming-Webhook).
