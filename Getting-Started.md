@@ -2,10 +2,12 @@ From nothing to a first backup. You need BorgStudio and borg installed ([Install
 
 ## 1. Add a repository
 
-A *repository* is where borg keeps your backups: a folder on a disk, on a server or on a Storage Box.
+A *repository* is where borg keeps your backups: a folder on a disk or USB drive, on a server or NAS, on a Storage Box
+or at BorgBase.
 
 1. Click **Add repository** (bottom left).
-2. Choose where it is: **Local folder**, **SSH server** or **Hetzner Storage Box**.
+2. Choose where it is, e.g. **Local folder**, **USB or external drive**, **SSH server** or **Hetzner Storage Box** (all
+   kinds: [Repositories](Repositories)).
 
    ![Choosing where the repository is](images/add-repository.png)
 

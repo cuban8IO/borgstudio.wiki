@@ -22,6 +22,9 @@ at once and for each one in detail.
 | 🟡 | the last scheduled backup is missing or failed; never backed up | the last run failed |
 | 🔴 | the last two scheduled backups are missing; no backup for longer than the job's overdue days | overdue days passed |
 
+Each repository also shows three lines: **Backups**, **Integrity check** (OK, thoroughly checked, errors, overdue,
+could not run, never checked – which counts as a warning once something was backed up) and **Restore test**.
+
 A scheduled backup gets an hour to finish before its time counts as missed. Storage almost full is yellow, full is red.
 Jobs started by hand only are grey (*backed up by hand only*).
 

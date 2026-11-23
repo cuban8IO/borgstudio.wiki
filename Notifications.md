@@ -37,6 +37,7 @@ runs read them with their key), otherwise in the system keychain. They never go 
 | Every success | every backup that worked |
 | Storage almost full / full | see below |
 | Overdue jobs | a job has not backed up for longer than its days (set in the job editor) |
+| Check errors | an [integrity check](Repositories#integrity-check) found errors or could not run, or a [restore test](Backup-Jobs#restore-test) failed |
 
 **Report the same problem of a job only once** (on by default) leaves out a problem that comes back unchanged until the
 job works again – which is then reported as *working again*.

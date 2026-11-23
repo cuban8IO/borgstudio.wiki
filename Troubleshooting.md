@@ -22,8 +22,8 @@ borg allows one writing process per repository. A backup fails with a lock error
 
 - an archive of the repository is [mounted](Mounting-Archives) – BorgStudio asks to unmount first,
 - another computer or a `borg` command line process is using the repository,
-- a crashed borg left a stale lock. If you are sure nothing else uses the repository, run
-  `borg break-lock <repository>`.
+- a crashed borg left a stale lock. If you are sure nothing else uses the repository, click **Release lock …** in the
+  repository's overview (see [Releasing a lock](Repositories#releasing-a-lock)).
 
 ## Mounting does not work
 

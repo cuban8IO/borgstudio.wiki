@@ -11,6 +11,11 @@ Each backup is an *archive* in the repository. The **Archives** tab lists them, 
 | Own share | what only this archive takes up in the repository – what deleting it would free |
 | Files | number of files |
 
+Marks under an archive's name tell what was verified: **✓ checked** or **✓✓ thoroughly checked** when the last good
+[integrity check](Repositories#integrity-check) covered it, **✗ check: errors** after a check found damage, and
+**↺ restore test OK** (or failed) from a [restore test](Backup-Jobs#restore-test). Archives kept for good show **kept**,
+and an archive's comment appears below its name.
+
 Details are read for the newest 20 archives; **Load more details** reads the next ones. borg needs a while for
 this (it reads all metadata of an archive), so BorgStudio caches the list: the tab opens at once and only asks borg
 for archives it has not seen yet. **Refresh** reads the list again.
@@ -47,6 +52,35 @@ it takes; you can also search only the archives already read.
 Double-click a hit (or **Versions…** in the browser) to see the versions of a file: one row per change of size or
 date, with the archives in which it stayed the same counted together, and the stretches of archives it is missing
 from (deleted, or not there yet). Any version can be restored – from the newest archive that has it.
+
+## Comparing archives
+
+What changed between two backups? Mark two archives (Ctrl/Shift) and click **Compare …** – or choose them in the
+window, older and newer – or select one and click **Compare with previous** for the archive of the same job before it.
+borg compares them (`borg diff`) and the window lists what is **new**, **changed** (with the data added and removed),
+**deleted**, or changed in **metadata only** (permissions, owner, times – hidden by default).
+
+![Comparing two archives](images/compare.png)
+
+Filter by kind of change and search in the paths; closing the window stops borg.
+
+## Managing archives
+
+**Manage ▾** acts on the marked archives:
+
+- **Rename …** – `borg rename`.
+- **Comment …** – a note kept in the archive (e.g. “before the update”).
+- **Keep** / **Don't keep** – puts `keep-` in front of the name, so the job's [clean-up](Cleaning-Up) no longer deletes
+  it – on every computer. Kept archives still belong to their job.
+- **Delete …** – `borg delete`, for good, after a confirmation naming them; then BorgStudio offers to free the space.
+- **Export …** – see below.
+
+## Exporting
+
+**Manage ▾ → Export …** writes a whole archive as one file, **Export selection …** in the archive browser the selected
+files and folders: **zip**, **tar.gz**, **tar.zst** or **tar** (by the file type you choose). The export shows its
+progress and can be cancelled; nothing is left behind then. zip files cannot hold links, so links are left out and
+counted; tar.zst needs `zstd` where borg runs.
 
 ## Mounting
 

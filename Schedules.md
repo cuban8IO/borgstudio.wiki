@@ -1,4 +1,4 @@
-A job can back up by itself: daily, on chosen weekdays or every few hours. Either the system's task scheduler starts
+A job can back up by itself: every few minutes or hours, daily, on chosen weekdays or monthly. Either the system's task scheduler starts
 it – also while BorgStudio is closed – or BorgStudio runs it itself from the notification area.
 
 ## Setting a schedule
@@ -10,11 +10,31 @@ In the [job editor](Backup-Jobs), **Schedule → Add schedule**:
 - **Daily** at a time,
 - **On weekdays** – pick the days – at a time,
 - **Every 1–12 hours**, starting at a time (e.g. every 4 hours from 08:00: 08:00, 12:00, 16:00, 20:00).
+- **Every few minutes** – 1, 2, 3, 5, 10, 15, 20 or 30 – around the clock, aligned to the full hour (every 15 minutes:
+  :00, :15, :30, :45).
+- **Monthly (weekday)** – the 1st–4th or last weekday of the month, e.g. the first Sunday – and **Monthly (date)** – day
+  1–28 or the last day – at a time.
+
+The same kinds plan the repositories' [automatic checks](Repositories#integrity-check).
 
 A job can have several schedules (for example every evening *and* at noon on weekdays). **Make up for missed times once
 at the next start** runs the job once when the computer was off at its time – however many times were missed.
 
 The job list shows each job's schedules and its next run.
+
+### Conditions
+
+Below the schedules, **Scheduled runs start only:**
+
+- **on mains power**, not on battery,
+- **not over a metered connection** (not available on macOS),
+- **over a cable**, not Wi-Fi,
+- **when the target is there** – the server answers, the folder exists; otherwise the run is *skipped* instead of
+  failed.
+
+The connection conditions apply to server repositories and to folders on network shares. A run held back is tried again
+every 15 minutes until the job's next time, then recorded as skipped with its reason. Runs by hand and through the
+webhook ignore the conditions. The job list shows them (*Starts only on mains power*).
 
 ### What a scheduled run needs
 

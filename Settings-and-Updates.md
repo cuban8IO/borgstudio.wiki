@@ -40,6 +40,13 @@ The update window offers the **release page** instead when BorgStudio cannot upd
 
 **Later** hides the banner until the next start. BorgStudio contacts only GitHub's public release list for this.
 
+## Restore test
+
+**Run restore tests with the automatic checks** (off by default) lets the repositories' automatic checks also restore
+the newest archive of each job that has a [restore test](Backup-Jobs#restore-test). Limits: **a sample at most** (1 GB)
+and **each file at most** (100 MB). Files whose source is unchanged – by **size and modification time**, or by **size
+only** – are compared byte by byte.
+
 ## Lock and vault
 
 PIN, automatic lock and vault: see [Security](Security).

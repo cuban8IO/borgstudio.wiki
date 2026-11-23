@@ -1,6 +1,6 @@
 **BorgStudio** is a desktop app for [BorgBackup](https://www.borgbackup.org/): it creates and uploads backups, cleans
-up old archives, runs them on a schedule, tells you when something needs you, shows how full your storage gets, and
-lets you browse, search, mount and restore archives – without the command line. It runs on Windows, macOS and Linux; on
+up old archives, runs them on a schedule, checks and test-restores them, tells you when something needs you, shows how
+full your storage gets, and lets you browse, search, compare, mount, export and restore archives – without the command line. It runs on Windows, macOS and Linux; on
 Windows it uses borg inside WSL.
 
 ![BorgStudio's overview of all repositories](images/dashboard.png)
@@ -14,17 +14,17 @@ Windows it uses borg inside WSL.
 
 | Page | What it covers |
 |---|---|
-| [Repositories](Repositories) | Local folders, SSH servers and Hetzner Storage Boxes; passphrases; the repository key |
-| [Backup jobs](Backup-Jobs) | What to back up, what to leave out, compression, running a backup |
-| [Schedules](Schedules) | Daily, weekdays, every few hours; the system's task scheduler or BorgStudio in the background |
+| [Repositories](Repositories) | Local folders, USB drives, SSH and SFTP servers, Hetzner Storage Boxes, BorgBase, rsync.net, network disks; integrity checks; limits; passphrases; the repository key |
+| [Backup jobs](Backup-Jobs) | What to back up (also a removable drive), what to leave out, commands before and after, restore tests, running tasks |
+| [Schedules](Schedules) | Every few minutes or hours, daily, weekdays, monthly; conditions; the system's task scheduler or BorgStudio in the background |
 | [Notifications](Notifications) | System notification, e-mail, webhook; full storage, overdue jobs, daily summary |
 | [Statistics](Statistics) | All repositories at a glance, storage forecast, the statistics of a repository |
 | [Cleaning up](Cleaning-Up) | Keeping daily/weekly/monthly archives, freeing space |
-| [Archives](Archives) | The archive list, the archive browser, searching all archives, versions of a file |
+| [Archives](Archives) | The archive list, the archive browser, searching all archives, versions of a file, comparing, managing and exporting archives |
 | [Restoring files](Restoring-Files) | Into a folder or back to the original place |
 | [Mounting archives](Mounting-Archives) | An archive as a read-only folder in Explorer, Finder or your file manager |
 | [Security](Security) | App lock with a PIN, the vault, the system keychain, SSH keys |
-| [Settings and updates](Settings-and-Updates) | Language, automatic lock, updates |
+| [Settings and updates](Settings-and-Updates) | Language, updates, restore tests, automatic lock |
 | [Incoming webhook](Incoming-Webhook) | Starting jobs from other programs over HTTP |
 | [Moving to another computer](Moving-to-Another-Computer) | Exporting and importing all settings |
 | [Troubleshooting](Troubleshooting) | Common problems and where BorgStudio keeps its files |
